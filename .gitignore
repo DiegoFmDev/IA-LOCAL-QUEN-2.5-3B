@@ -1,0 +1,5 @@
+entorno/
+models/
+__pycache__/
+*.gguf
+historial.txt
