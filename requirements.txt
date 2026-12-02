@@ -1,5 +1,6 @@
 annotated-doc==0.0.4
 anyio==4.13.0
+chromadb==1.5.9
 certifi==2026.5.20
 click==8.4.1
 diskcache==5.6.3
@@ -13,15 +14,19 @@ huggingface_hub==1.19.0
 idna==3.18
 Jinja2==3.1.6
 llama_cpp_python==0.3.28
+langchain-text-splitters==1.1.2
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
 mdurl==0.1.2
 numpy==2.4.6
 packaging==26.2
+pandas==3.0.3
 psutil==7.2.2
 Pygments==2.20.0
+pypdf==6.13.3
 PyYAML==6.0.3
 rich==15.0.0
+sentence-transformers==5.6.0
 shellingham==1.5.4
 tqdm==4.68.2
 typer==0.25.1

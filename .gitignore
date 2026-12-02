@@ -1,5 +1,16 @@
+# Entorno y modelos
 entorno/
 models/
-__pycache__/
 *.gguf
+__pycache__/
+*.pyc
+
+# Conversaciones locales
 historial.txt
+historial.json
+
+# Documentos de trabajo
+docs/*.pdf
+
+# Herramientas
+.qodo/
